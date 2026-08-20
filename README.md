@@ -185,6 +185,11 @@ AIHeart-CVD-Prediction/
 └── requirements.txt
 ```
 
+## 📄 License
+
+This project is licensed under the GNU General Public License v3.0 (`GPL-3.0-only`).
+See `LICENSE` and `COPYING` for details.
+
 ## ❓ Troubleshooting
 
 - `Failed data processing`: check file extension and required columns.
